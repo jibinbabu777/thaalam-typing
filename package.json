@@ -1,0 +1,7 @@
+{
+  "name": "thaalam-typing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Beginner-friendly Malayalam typing tutor",
+  "scripts": { "test": "node --test tests/course.test.js", "start": "python -m http.server 5173" }
+}
